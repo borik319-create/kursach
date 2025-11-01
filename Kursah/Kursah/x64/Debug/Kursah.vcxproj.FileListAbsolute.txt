@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\Курсовая работа\Kursah\Kursah\x64\Debug\Kursah.vcxproj.AssemblyReference.cache
+C:\Users\user\Desktop\Курсовая работа\Kursah\Kursah\x64\Debug\Kursah.MyForm.resources
+C:\Users\user\Desktop\Курсовая работа\Kursah\Kursah\x64\Debug\Kursah.MyForm1.resources
+C:\Users\user\Desktop\Курсовая работа\Kursah\Kursah\x64\Debug\Kursah.vcxproj.GenerateResource.cache
+C:\Users\user\Desktop\Курсовая работа\Kursah\Kursah\x64\Debug\Kursah.MyForm2.resources
+C:\Users\user\Desktop\Курсовая работа\Kursah\Kursah\x64\Debug\Kursah.MyForm3.resources
+C:\Users\user\Desktop\Курсовая работа\Kursah\Kursah\x64\Debug\Kursah.MyForm4.resources
+C:\Users\user\Desktop\Курсовая работа\Kursah\Kursah\x64\Debug\Kursah.MyForm5.resources
+C:\Users\user\Desktop\Курсовая работа\Kursah\Kursah\x64\Debug\Kursah.MyForm6.resources
+C:\Users\user\Desktop\Курсовая работа\Kursah\Kursah\x64\Debug\Kursah.MyForm7.resources
+C:\Users\user\Desktop\Курсовая работа\Kursah\x64\Debug\Spravka.chm

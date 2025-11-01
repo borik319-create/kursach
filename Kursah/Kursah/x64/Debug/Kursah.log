@@ -1,0 +1,2 @@
+﻿  Kursah.vcxproj -> C:\Users\user\Desktop\Курсовая работа\Курсач\Kursah\x64\Debug\Kursah.exe
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets(5364,5): error MSB3030: не удалось скопировать файл "C:\Users\user\Desktop\Курсовая работа\Курсач\Source\Spravka.chm" - файл не найден.
